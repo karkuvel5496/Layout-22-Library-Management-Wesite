@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment Page</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f7f7f7;
+      color: #333;
+    }
+
+    /* NAVBAR */
+    header {
+      background: #fff3e0;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      background: orange;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 5px;
+    }
+
+
+         *{
+        font-family: Arial, sans-serif;
+        box-sizing: border-box;
+    }
+
+    .success-container{
+        max-width: 1000px;
+        margin: auto;
+        padding: 40px;
+        display: flex;
+        gap: 40px;
+    }
+
+    .left{
+        flex: 1;
+    }
+
+    .right{
+        width: 260px;
+        display: block;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .checkmark{
+        font-size: 80px;
+        color: #4CAF50;
+        margin-bottom: 10px;
+    }
+
+    h2{
+        margin: 10px 0;
+    }
+
+    .sub-text{
+        color: #666;
+        margin-bottom: 30px;
+    }
+
+    .info{
+        margin-bottom: 20px;
+    }
+
+    .info label{
+        display: block;
+        font-weight: bold;
+        margin-bottom: 4px;
+    }
+
+    .info span{
+        color: #555;
+    }
+
+    .buttons{
+        margin-top: 30px;
+        display: flex;
+        gap: 20px;
+    }
+
+    .btn-primary{
+        background: #f6a400;
+        color: #fff;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .btn-secondary{
+        background: #f2f2f2;
+        color: #000;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .img-box{
+        background: #fdecec;
+        border-radius: 10px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .img-box img{
+        width: 100%;
+        border-radius: 8px;
+    }
+
+
+     footer {
+      background:  #ffe0b2;
+      padding: 30px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    footer h4 {
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      display: block;
+      color: #333;
+      text-decoration: none;
+      margin-bottom: 6px;
+    }
+
+    .copyright {
+      text-align: center;
+      padding: 10px;
+      background: #ffe0b2;
+      font-size: 13px;
+    }
+
+    .social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #333;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: orange;
+  transform: scale(1.2);
+}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="logo.png" alt=""> Books World</div>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="login-btn" href="login.html">Login</a>
+    <a style="background-color: white; color:black;" class="login-btn" href="Register.html">Register</a>
+  </nav>
+</header>
+
+
+<div class="success-container">
+
+    
+    <div class="left">
+        <div class="checkmark"><img src="tick.png" alt=""></div>
+
+        <h2>Payment Successful</h2>
+        <p class="sub-text">
+            Your payment has been completed successfully.
+            Thank you for clearing the library fine.
+        </p>
+
+        <div class="info">
+            <label>Payment ID / Transaction ID</label>
+            <span>1234567890</span>
+        </div>
+
+        <div class="info">
+            <label>Paid Amount</label>
+            <span>$25.00</span>
+        </div>
+
+        <div class="info">
+            <label>Payment Date</label>
+            <span>July 26, 2024</span>
+        </div>
+
+        <div class="info">
+            <label>Payment Method</label>
+            <span>Card</span>
+        </div>
+
+        <div class="buttons">
+            <a href="dash.html"><button class="btn-primary">Go to Dashboard</button></a>
+            <a href="books.html"><button class="btn-secondary">View My Books</button></a>
+        </div>
+    </div>
+    <div class="right">
+        <div class="img-box">
+            <img src="pay1.jpg" alt="">
+        </div>
+        <div class="img-box" style="background:#000">
+            <img src="pay2.jpg" alt="">
+        </div>
+        <div class="img-box">
+            <img src="pay3.jpg" alt="">
+        </div>
+        <div class="img-box">
+            <img src="pay4.jpg" alt="">
+        </div>
+    </div>
+
+</div>
+
+<footer>
+  <div>
+    <h4><img src="logo.png" alt="">Books World</h4>
+    <a href="#">Home</a>
+    <a href="#">Books</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div>
+    <h4>Policies</h4>
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <div>
+    <h4>Address</h4>
+    <p>45, West Street,<br>3rd Floor,<br>Chennai - 600001</p>
+  </div>
+
+ <div>
+  <h4>Email</h4>
+  <p>paygen1234@gmail.com</p>
+
+  <div class="social-icons">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+  </div>
+</div>
+
+</footer>
+
+<div class="copyright">
+  © 2024 Academica Library. All rights reserved.
+</div>
+
+</body>
+</html>

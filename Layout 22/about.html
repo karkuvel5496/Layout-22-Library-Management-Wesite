@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Page</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f7f7f7;
+      color: #333;
+    }
+
+    /* NAVBAR */
+    header {
+      background: #fff3e0;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      background: orange;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 5px;
+    }
+
+
+       * {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  /* HERO SECTION */
+  .hero {
+    position: relative;
+    max-width: 1000px;
+    margin: 30px auto;
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  .hero img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+  }
+
+  .hero-overlay h1 {
+    margin: 0 0 10px;
+    font-size: 32px;
+  }
+
+  .hero-overlay p {
+    max-width: 600px;
+    font-size: 16px;
+    opacity: 0.95;
+  }
+
+  /* CONTENT */
+  .content {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+
+  .content h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+  }
+
+  .content p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+
+  /* CARDS */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .card {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 20px;
+    background: #fff;
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transform: translateY(-5px);
+  }
+
+  .card h4 {
+    margin: 10px 0 8px;
+    font-size: 16px;
+  }
+
+  .card p {
+    font-size: 14px;
+    color: #666;
+  }
+
+  .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background: #f2f2f2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+  }
+
+  @media (max-width: 900px) {
+    .cards {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 500px) {
+    .cards {
+      grid-template-columns: 1fr;
+    }
+  }
+
+
+     footer {
+      background:  #ffe0b2;
+      padding: 30px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    footer h4 {
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      display: block;
+      color: #333;
+      text-decoration: none;
+      margin-bottom: 6px;
+    }
+
+    .copyright {
+      text-align: center;
+      padding: 10px;
+      background: #ffe0b2;
+      font-size: 13px;
+    }
+
+    .social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #333;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: orange;
+  transform: scale(1.2);
+}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="logo.png" alt=""> Books World</div>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="login-btn" href="login.html">Login</a>
+    <a style="background-color: white; color:black;" class="login-btn" href="Register.html">Register</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <img src="ab1.png" alt="Library">
+  <div class="hero-overlay">
+    <h1>About Our Library</h1>
+    <p>
+      A modern digital solution for managing books, members,
+      and library operations efficiently.
+    </p>
+  </div>
+</div>
+
+<div class="content">
+
+  <h2>Who We Are</h2>
+  <p>
+    Academica is a comprehensive library management system designed to
+    streamline and enhance the operations of academic libraries. Our platform
+    provides a user-friendly interface for managing books, members, and all
+    aspects of library administration.
+  </p>
+
+  <h2>Our Mission</h2>
+  <p>
+    Our mission is to empower libraries with the tools they need to provide
+    exceptional service to their communities. We aim to simplify library
+    management, improve efficiency, and foster a love of learning.
+  </p>
+
+  <h2>Who Can Use This System</h2>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🎓</div>
+      <h4>Students & Members</h4>
+      <p>Access library resources, manage accounts, and borrow books.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📚</div>
+      <h4>Librarians</h4>
+      <p>Manage book catalogs, member accounts, and borrowing processes.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">⚙️</div>
+      <h4>Library Administrators</h4>
+      <p>Oversee operations, generate reports, and manage system settings.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏫</div>
+      <h4>Educational Institutions</h4>
+      <p>Implement a modern library management system to enhance services.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div>
+    <h4><img src="logo.png" alt="">Books World</h4>
+    <a href="#">Home</a>
+    <a href="#">Books</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div>
+    <h4>Policies</h4>
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <div>
+    <h4>Address</h4>
+    <p>45, West Street,<br>3rd Floor,<br>Chennai - 600001</p>
+  </div>
+
+ <div>
+  <h4>Email</h4>
+  <p>paygen1234@gmail.com</p>
+
+  <div class="social-icons">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+  </div>
+</div>
+
+</footer>
+
+<div class="copyright">
+  © 2024 Academica Library. All rights reserved.
+</div>
+
+</body>
+</html>

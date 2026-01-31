@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f7f7f7;
+      color: #333;
+    }
+
+    /* NAVBAR */
+    header {
+      background: #fff3e0;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      background: orange;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 5px;
+    }
+
+
+      * {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  .login-container {
+    max-width: 420px;
+    margin: 80px auto;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .login-container h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+  }
+
+  .form-group {
+    text-align: left;
+    margin-bottom: 18px;
+  }
+
+  .form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+  }
+
+  .form-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+
+  .role-buttons {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0 30px;
+  }
+
+  .role-buttons button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  .role-buttons button:hover {
+    border-color: #f9a825;
+    color: #f9a825;
+  }
+
+  .login-btn {
+    width: 100%;
+    background: #f9a825;
+    border: none;
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  }
+
+  .login-btn:hover {
+    background: #e09110;
+  }
+
+  .register {
+    margin-top: 18px;
+    font-size: 14px;
+  }
+
+  .register a {
+    color: #777;
+    text-decoration: none;
+  }
+
+  .register a:hover {
+    text-decoration: underline;
+  }
+
+
+     footer {
+      background:  #ffe0b2;
+      padding: 30px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    footer h4 {
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      display: block;
+      color: #333;
+      text-decoration: none;
+      margin-bottom: 6px;
+    }
+
+    .copyright {
+      text-align: center;
+      padding: 10px;
+      background: #ffe0b2;
+      font-size: 13px;
+    }
+
+    .social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #333;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: orange;
+  transform: scale(1.2);
+}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="logo.png" alt=""> Books World</div>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="login-btn" href="login.html">Login</a>
+    <a style="background-color: white; color:black;" class="login-btn" href="Register.html">Register</a>
+  </nav>
+</header>
+
+
+<div class="login-container">
+  <h2>Welcome Back</h2>
+
+  <div class="form-group">
+    <label>Email / User ID</label>
+    <input type="text" placeholder="Enter your email or user ID">
+  </div>
+
+  <div class="form-group">
+    <label>Password</label>
+    <input type="password" placeholder="Enter your password">
+  </div>
+
+  <div class="role-buttons">
+    <button type="button">Student</button>
+    <button type="button">Librarian</button>
+  </div>
+
+  <a href="Dash.html"><button class="login-btn">Login</button></a>
+
+  <div class="register">
+    New user? <a href="#">Register</a>
+  </div>
+</div>
+
+<footer>
+  <div>
+    <h4><img src="logo.png" alt="">Books World</h4>
+    <a href="#">Home</a>
+    <a href="#">Books</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div>
+    <h4>Policies</h4>
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <div>
+    <h4>Address</h4>
+    <p>45, West Street,<br>3rd Floor,<br>Chennai - 600001</p>
+  </div>
+
+ <div>
+  <h4>Email</h4>
+  <p>paygen1234@gmail.com</p>
+
+  <div class="social-icons">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+  </div>
+</div>
+
+</footer>
+
+<div class="copyright">
+  © 2024 Academica Library. All rights reserved.
+</div>
+
+</body>
+</html>

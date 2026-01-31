@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Books Page</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f7f7f7;
+      color: #333;
+    }
+
+    /* NAVBAR */
+    header {
+      background: #fff3e0;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      background: orange;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 5px;
+    }
+
+       .books-section {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+
+  .books-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .books-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .book-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color:#fff3e0;
+    color:black;
+    transition: transform 0.3s;
+  }
+
+  .book-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .book-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 15px auto;
+  }
+
+  .book-content {
+    padding: 15px;
+  }
+
+  .book-content h4 {
+    margin: 0 0 6px;
+    font-size: 18px;
+  }
+
+  .book-content p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #555;
+  }
+
+  @media (max-width: 768px) {
+    .books-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .books-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+     footer {
+      background:  #ffe0b2;
+      padding: 30px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    footer h4 {
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      display: block;
+      color: #333;
+      text-decoration: none;
+      margin-bottom: 6px;
+    }
+
+    .copyright {
+      text-align: center;
+      padding: 10px;
+      background: #ffe0b2;
+      font-size: 13px;
+    }
+
+    .social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #333;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: orange;
+  transform: scale(1.2);
+}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="logo.png" alt=""> Books World</div>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="login-btn" href="login.html">Login</a>
+    <a style="background-color: white; color:black;" class="login-btn" href="Register.html">Register</a>
+  </nav>
+</header>
+
+
+
+<div class="books-section">
+  <h2>Books</h2>
+
+  <div class="books-grid">
+
+    <a style="text-decoration: none;" href="detail.html"><div class="book-card">
+      <img src="book1.jpg" alt="Book">
+      <div class="book-content">
+        <h4>The Power of Habit</h4>
+        <p>Author: Charles Duhigg</p>
+        <p>Category: Self Help</p>
+      </div>
+    </div></a>
+
+    <div class="book-card">
+      <img src="book2.jpg" alt="Book">
+      <div class="book-content">
+        <h4>Atomic Habits</h4>
+        <p>Author: James Clear</p>
+        <p>Category: Self Improvement</p>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <img src="book3.jpg" alt="Book">
+      <div class="book-content">
+        <h4>Rich Dad Poor Dad</h4>
+        <p>Author: Robert Kiyosaki</p>
+        <p>Category: Finance</p>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <img src="book4.jpg" alt="Book">
+      <div class="book-content">
+        <h4>Think and Grow Rich</h4>
+        <p>Author: Napoleon Hill</p>
+        <p>Category: Motivation</p>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <img src="book5.jpg" alt="Book">
+      <div class="book-content">
+        <h4>Wings of Fire</h4>
+        <p>Author: A.P.J Abdul Kalam</p>
+        <p>Category: Biography</p>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <img src="book6.jpg" alt="Book">
+      <div class="book-content">
+        <h4>Ikigai</h4>
+        <p>Author: Hector Garcia</p>
+        <p>Category: Lifestyle</p>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <img src="book7.jpg" alt="Book">
+      <div class="book-content">
+        <h4>1984</h4>
+        <p>Author: George Orwell</p>
+        <p>Category: Fiction</p>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <img src="book8.jpg" alt="Book">
+      <div class="book-content">
+        <h4>The Alchemist</h4>
+        <p>Author: Paulo Coelho</p>
+        <p>Category: Fiction</p>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <img src="book9.jpg" alt="Book">
+      <div class="book-content">
+        <h4>Deep Work</h4>
+        <p>Author: Cal Newport</p>
+        <p>Category: Productivity</p>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <img src="book10.jpg" alt="Book">
+      <div class="book-content">
+        <h4>Start With Why</h4>
+        <p>Author: Simon Sinek</p>
+        <p>Category: Business</p>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <img src="book2.jpg" alt="Book">
+      <div class="book-content">
+        <h4>The Psychology of Money</h4>
+        <p>Author: Morgan Housel</p>
+        <p>Category: Finance</p>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <img src="book6.jpg" alt="Book">
+      <div class="book-content">
+        <h4>Zero to One</h4>
+        <p>Author: Peter Thiel</p>
+        <p>Category: Startup</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div>
+    <h4><img src="logo.png" alt="">Books World</h4>
+    <a href="#">Home</a>
+    <a href="#">Books</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div>
+    <h4>Policies</h4>
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <div>
+    <h4>Address</h4>
+    <p>45, West Street,<br>3rd Floor,<br>Chennai - 600001</p>
+  </div>
+
+ <div>
+  <h4>Email</h4>
+  <p>paygen1234@gmail.com</p>
+
+  <div class="social-icons">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+  </div>
+</div>
+
+</footer>
+
+<div class="copyright">
+  © 2024 Academica Library. All rights reserved.
+</div>
+
+</body>
+</html>

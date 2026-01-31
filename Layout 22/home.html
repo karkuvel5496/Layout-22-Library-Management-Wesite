@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home Page</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f7f7f7;
+      color: #333;
+    }
+
+    /* NAVBAR */
+    header {
+      background: #fff3e0;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      background: orange;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 5px;
+    }
+
+    .hero {
+      height: 420px;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url('h1.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: auto;
+      margin-bottom: 20px;
+    }
+
+    .hero button {
+      padding: 10px 20px;
+      border: none;
+      margin: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: orange;
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: #000;
+      color: #fff;
+    }
+
+    section {
+      padding: 50px 40px;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #666;
+      margin-bottom: 30px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .card i {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: orange;
+    }
+
+    .card h4 {
+      margin-bottom: 8px;
+    }
+
+    .light {
+      background: #e8f6f7;
+    }
+
+    footer {
+      background:  #ffe0b2;
+      padding: 30px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    footer h4 {
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      display: block;
+      color: #333;
+      text-decoration: none;
+      margin-bottom: 6px;
+    }
+
+    .copyright {
+      text-align: center;
+      padding: 10px;
+      background: #ffe0b2;
+      font-size: 13px;
+    }
+
+    .social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #333;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: orange;
+  transform: scale(1.2);
+}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="logo.png" alt=""> Books World</div>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="login-btn" href="login.html">Login</a>
+    <a style="background-color: white; color:black;" class="login-btn" href="Register.html">Register</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div>
+    <h1>Smart Library Management System</h1>
+    <p>Streamline your library operations with our intuitive and powerful platform.</p>
+    <button class="btn-primary">Browse Books</button>
+    <button class="btn-secondary">Login</button>
+  </div>
+</div>
+
+<section>
+  <h2>Key Features</h2>
+  <p class="subtitle">Explore the powerful features of our system</p>
+
+  <div class="card-grid">
+    <div class="card">
+      <i class="fa fa-search"></i>
+      <h4>Search Books</h4>
+      <p>Find books by title, author or keyword.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa fa-book"></i>
+      <h4>Borrow & Return</h4>
+      <p>Simple borrowing and returning system.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa fa-calendar"></i>
+      <h4>Track Due Dates</h4>
+      <p>Never miss a return deadline.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa fa-user-shield"></i>
+      <h4>Admin Management</h4>
+      <p>Complete control over library data.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Why Cheese Us</h2>
+
+  <div class="card-grid">
+    <div class="card">
+      <i class="fa fa-search"></i>
+      <h4>Simple Interface</h4>
+      <p>Intuctive design for easy navigation and easy </p>
+    </div>
+
+    <div class="card">
+      <i class="fa fa-book"></i>
+      <h4>Accurate & Fast Management</h4>
+      <p>Precise and effcient management of library resources</p>
+    </div>
+
+    <div class="card">
+      <i class="fa fa-calendar"></i>
+      <h4>Time Savings</h4>
+      <p>Automated processes save time and reduce manual effort</p>
+    </div>
+
+    <div class="card">
+      <i class="fa fa-user-shield"></i>
+      <h4>Secure & Reliable</h4>
+      <p>Robust security measures to protect data and ensure system reliability</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>What We Offer</h2>
+
+  <div class="card-grid">
+    <div class="card light">
+      <h4>Easy Book Search</h4>
+      <p>Quickly find books by tittle author, or keyword</p>
+    </div>
+
+    <div class="card light">
+      <h4>Book Issue / Return</h4>
+      <p>Streamline the process and returning books</p>
+    </div>
+
+    <div class="card light">
+      <h4>Due Date / Fine</h4>
+      <p>Automated tracking of due dates and fine for overdue items</p>
+    </div>
+
+    <div class="card light">
+      <h4>User Management</h4>
+      <p>Manage member accounts and book inventory effciently</p>
+    </div>
+
+    <div class="card light">
+      <h4>Secure Login</h4>
+      <p>Secure access with role based permissions for different users types</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <h4><img src="logo.png" alt="">Books World</h4>
+    <a href="#">Home</a>
+    <a href="#">Books</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div>
+    <h4>Policies</h4>
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <div>
+    <h4>Address</h4>
+    <p>45, West Street,<br>3rd Floor,<br>Chennai - 600001</p>
+  </div>
+
+ <div>
+  <h4>Email</h4>
+  <p>paygen1234@gmail.com</p>
+
+  <div class="social-icons">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+  </div>
+</div>
+
+</footer>
+
+<div class="copyright">
+  © 2024 Academica Library. All rights reserved.
+</div>
+
+</body>
+</html>

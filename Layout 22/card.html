@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Card Page</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f7f7f7;
+      color: #333;
+    }
+
+    header {
+      background: #fff3e0;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      background: orange;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 5px;
+    }
+
+
+      *{
+        font-family: Arial, sans-serif;
+        box-sizing: border-box;
+    }
+
+    .payment-container{
+        max-width: 700px;
+        margin: auto;
+        padding: 30px;
+    }
+
+    h2{
+        margin-bottom: 20px;
+    }
+
+    .card-banner{
+        background: linear-gradient(135deg,#f3c1ad,#b86b5b);
+        border-radius: 10px;
+        padding: 40px;
+        margin-bottom: 30px;
+        position: relative;
+        height: 180px;
+    }
+
+    .card-mock{
+        background: linear-gradient(135deg,#c15c49,#8b3e2f);
+        width: 320px;
+        height: 170px;
+        border-radius: 12px;
+        padding: 20px;
+        color: #fff;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .card-strip{
+        background: #111;
+        height: 30px;
+        margin-bottom: 20px;
+    }
+
+    .card-line{
+        background: #ddd;
+        height: 12px;
+        width: 80%;
+        margin-bottom: 10px;
+    }
+
+    label{
+        display: block;
+        margin-top: 15px;
+        margin-bottom: 5px;
+        font-weight: 600;
+    }
+
+    input{
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+    }
+
+    .secure-text{
+        margin-top: 10px;
+        font-size: 13px;
+        color: #777;
+    }
+
+    .amount-section{
+        margin-top: 30px;
+        width: 100%;
+    }
+
+    .amount-row{
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 8px;
+        color: #666;
+    }
+
+    .amount-row.total{
+        font-weight: bold;
+        color: #000;
+        margin-top: 10px;
+    }
+
+    .pay-btn{
+        margin-top: 40px;
+        text-align: center;
+    }
+
+    .pay-btn button{
+        width: 300px;
+        padding: 12px;
+        background: #f6a400;
+        color: #fff;
+        font-size: 16px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    .pay-btn button:hover{
+        background: #e69500;
+    }
+
+     footer {
+      background:  #ffe0b2;
+      padding: 30px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    footer h4 {
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      display: block;
+      color: #333;
+      text-decoration: none;
+      margin-bottom: 6px;
+    }
+
+    .copyright {
+      text-align: center;
+      padding: 10px;
+      background: #ffe0b2;
+      font-size: 13px;
+    }
+
+    .social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #333;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: orange;
+  transform: scale(1.2);
+}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="logo.png" alt=""> Books World</div>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="login-btn" href="login.html">Login</a>
+    <a style="background-color: white; color:black;" class="login-btn" href="Register.html">Register</a>
+  </nav>
+</header>
+
+<div class="payment-container">
+
+    <h2>Card Payment</h2>
+
+    <div class="card-banner">
+        <div class="card-mock">
+            <div class="card-strip"></div>
+            <div class="card-line"></div>
+            <div class="card-line" style="width:60%"></div>
+            <small>OWNER NAME</small>
+        </div>
+    </div>
+
+    <label>Card Number</label>
+    <input type="text" placeholder="1234 5678 9012 3456">
+
+    <label>Name on Card</label>
+    <input type="text" placeholder="John Doe">
+
+    <label>Expiry Date (MM/YY)</label>
+    <input type="text" placeholder="MM/YY">
+
+    <label>CVV</label>
+    <input type="password" placeholder="*">
+
+    <div class="secure-text">
+        Your card details are encrypted and secure.
+    </div>
+
+    <div class="amount-section">
+        <div class="amount-row">
+            <span>Fine Amount</span>
+            <span>$15.00</span>
+        </div>
+        <div class="amount-row">
+            <span>Service Fee</span>
+            <span>$0.00</span>
+        </div>
+        <div class="amount-row total">
+            <span>Total Amount</span>
+            <span>$15.00</span>
+        </div>
+    </div>
+
+    <div class="pay-btn">
+        <a href="pay.html"><button>Pay Now</button></a>
+    </div>
+
+</div>
+
+<footer>
+  <div>
+    <h4><img src="logo.png" alt="">Books World</h4>
+    <a href="#">Home</a>
+    <a href="#">Books</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div>
+    <h4>Policies</h4>
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <div>
+    <h4>Address</h4>
+    <p>45, West Street,<br>3rd Floor,<br>Chennai - 600001</p>
+  </div>
+
+ <div>
+  <h4>Email</h4>
+  <p>paygen1234@gmail.com</p>
+
+  <div class="social-icons">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+  </div>
+</div>
+
+</footer>
+
+<div class="copyright">
+  © 2024 Academica Library. All rights reserved.
+</div>
+
+</body>
+</html>

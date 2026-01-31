@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Details Page</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f7f7f7;
+      color: #333;
+    }
+
+    /* NAVBAR */
+    header {
+      background: #fff3e0;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      background: orange;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 5px;
+    }
+
+
+      * {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  .book-page {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+
+  h1 {
+    margin-bottom: 20px;
+  }
+
+  /* TOP SECTION */
+  .book-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+
+  .book-info {
+    flex: 1;
+  }
+
+  .book-info h2 {
+    margin-bottom: 10px;
+  }
+
+  .book-info p {
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.5;
+  }
+
+  .borrow-btn {
+    background: #eee;
+    border: 1px solid #ccc;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  .book-cover {
+    width: 280px;
+    height: 360px;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .book-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* DETAILS */
+  .details-section h3 {
+    margin-bottom: 15px;
+  }
+
+  .detail-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 18px;
+  }
+
+  .detail-box h4 {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 4px;
+  }
+
+  .detail-box p {
+    font-weight: bold;
+  }
+
+  .single-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* DESCRIPTION */
+  .description h3 {
+    margin-bottom: 10px;
+  }
+
+  .description p {
+    line-height: 1.7;
+    color: #555;
+  }
+
+  @media (max-width: 900px) {
+    .book-top {
+      flex-direction: column;
+    }
+
+    .book-cover {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+     footer {
+      background:  #ffe0b2;
+      padding: 30px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    footer h4 {
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      display: block;
+      color: #333;
+      text-decoration: none;
+      margin-bottom: 6px;
+    }
+
+    .copyright {
+      text-align: center;
+      padding: 10px;
+      background: #ffe0b2;
+      font-size: 13px;
+    }
+
+    .social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #333;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: orange;
+  transform: scale(1.2);
+}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="logo.png" alt=""> Books World</div>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="login-btn" href="login.html">Login</a>
+    <a style="background-color: white; color:black;" class="login-btn" href="Register.html">Register</a>
+  </nav>
+</header>
+
+<div class="book-page">
+
+  <h1>Book Details</h1>
+
+  <div class="book-top">
+    <div class="book-info">
+      <h2>The History of Modern Physics</h2>
+      <p>
+        Explore the evolution of physics from the late 19th century to the
+        present day, covering quantum mechanics, relativity, and particle
+        physics.
+      </p>
+      <a href="card.html"><button style="background-color: orangered;" class="borrow-btn">Buy Now</button></a>
+    </div>
+
+    <div class="book-cover">
+      <img src="book1.jpg" alt="Book Cover">
+    </div>
+  </div>
+
+  <div class="details-section">
+    <h3>Book Details</h3>
+
+    <div class="detail-row">
+      <div class="detail-box">
+        <h4>Author</h4>
+        <p>Dr. Eleanor Vance</p>
+      </div>
+      <div class="detail-box">
+        <h4>ISBN</h4>
+        <p>365-36587589-25-4</p>
+      </div>
+    </div>
+
+    <div class="detail-row">
+      <div class="detail-box">
+        <h4>Publisher</h4>
+        <p>Academic Press</p>
+      </div>
+      <div class="detail-box">
+        <h4>Publish Date</h4>
+        <p>12-12-1990</p>
+      </div>
+    </div>
+
+    <div class="detail-row single-row">
+      <div class="detail-box">
+        <h4>Available Copies</h4>
+        <p>3</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="description">
+    <h3>Description</h3>
+    <p>
+      This comprehensive volume traces the development of modern physics, from
+      the groundbreaking discoveries of the late 19th century to the
+      cutting-edge research of today. It delves into the key theories and
+      experiments that have shaped our understanding of the universe, including
+      quantum mechanics, relativity, and particle physics. The book also
+      examines the contributions of prominent physicists and the societal
+      impact of their work. Ideal for students and researchers alike, this book
+      provides a thorough and engaging overview of the field.
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  <div>
+    <h4><img src="logo.png" alt="">Books World</h4>
+    <a href="#">Home</a>
+    <a href="#">Books</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div>
+    <h4>Policies</h4>
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <div>
+    <h4>Address</h4>
+    <p>45, West Street,<br>3rd Floor,<br>Chennai - 600001</p>
+  </div>
+
+ <div>
+  <h4>Email</h4>
+  <p>paygen1234@gmail.com</p>
+
+  <div class="social-icons">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+  </div>
+</div>
+
+</footer>
+
+<div class="copyright">
+  © 2024 Academica Library. All rights reserved.
+</div>
+
+</body>
+</html>
